@@ -11,6 +11,9 @@ An end-to-end incident dashboard that ingests synthetic production logs, detects
 - “Request Spike” visualization in the incident detail view (simulated metrics)
 - Graceful fallback to mock analysis when Gemini calls fail (e.g., `API_KEY_INVALID`)
 
+<img width="1277" height="695" alt="Project WorkFLow" src="https://github.com/user-attachments/assets/1f5f98a0-0c4a-4172-9d40-3d71553deb97" />
+
+
 ## Repo Structure
 
 - `backend/` FastAPI service (log ingestion, detection, Gemini integration, resolve endpoint)
